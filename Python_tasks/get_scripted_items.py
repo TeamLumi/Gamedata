@@ -161,9 +161,96 @@ special_cases = {
             'label_name': "ev_r221r0101_item_add"
         }
     ],
+    'ev_t04r0301_sunglasses_06': [
+        {
+            "itemId": 2,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 3,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 4,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 6,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 7,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 8,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 9,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 10,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 11,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 13,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 14,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+        {
+            "itemId": 15,
+            'quantity': 3,
+            'label_name': "ev_t04r0301_sunglasses_06"
+        },
+    ],
+    'ev_t04r0301_sunglasses_08': [],
+    'pos_c05_judge_10_common': [
+        {
+            "itemId": 194,
+            "quantity": 1,
+            "label_name": "pos_c05_judge_10_common"
+        },
+    ],
+    'ev_r221r0201_oldman1_item_get_common_01': [
+        {
+            "itemId": 241,
+            "quantity": 1,
+            "label_name": "ev_r221r0201_oldman1_item_get_common_01"
+        },
+        {
+            "itemId": 268,
+            "quantity": 1,
+            "label_name": "ev_r221r0201_oldman1_item_get_common_01"
+        },
+        {
+            "itemId": 275,
+            "quantity": 1,
+            "label_name": "ev_r221r0201_oldman1_item_get_common_01"
+        },
+    ],
 
     # These ones are only for Lumi
-    'ev_turearuki_poke_item_get': [{'itemId': 0, 'quantity': 1, 'label_name': 'ev_turearuki_poke_item_get'}],
+    'ev_turearuki_poke_item_get': [],
     'ev_d01r0102_leader_01_stone': [
         {'itemId': 80, 'quantity': 1, 'label_name': 'ev_d01r0102_leader_01_stone'},
         {'itemId': 81, 'quantity': 1, 'label_name': 'ev_d01r0102_leader_01_stone'},
